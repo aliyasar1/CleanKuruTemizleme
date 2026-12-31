@@ -52,6 +52,7 @@
     "addressCountry": "TR"
   },
   "hasMap": "https://www.google.com/maps/place/?q=&ftid=0x14cab0983ba00651:0xecbd12e0cb5a5e35",
+  "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kuru temizleme"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Organik kuru temizleme"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gelinlik temizliği"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Deri ve süet temizliği"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Şapka temizliği"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Ütü"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Terzi"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Lostra"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Perde yıkama"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Halı yıkama"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Yorgan yıkama"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Nevresim yıkama"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Çamaşır yıkama"}}],
   "openingHoursSpecification": [
     {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "08:00", "closes": "21:00"},
     {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "20:00"}
@@ -81,7 +82,7 @@
       <div class="hud">
         <h1 class="mono"><i></i>Çengelköy'de kuru temizleme ve terzi</h1>
         <div class="slides">
-          <div class="slide on"><p class="name">Kuru temizleme</p><p class="line">Hassas kumaşa özenli bakım.</p><p class="mono extra">Takım elbise · Mont · Kaban</p></div>
+          <div class="slide on"><p class="name">Kuru temizleme</p><p class="line">Hassas kumaşa özenli bakım.</p><p class="mono extra">Takım elbise · Gelinlik · Deri</p></div>
           <div class="slide"><p class="name">Ütü</p><p class="line">Kırışıksız, giymeye hazır.</p><p class="mono extra">Buharlı profesyonel ütü</p></div>
           <div class="slide"><p class="name">Terzi</p><p class="line">Üzerinize tam otursun.</p><p class="mono extra">Paça · Daraltma · Fermuar</p></div>
           <div class="slide"><p class="name">Lostra</p><p class="line">Ayakkabınız yeniden parlasın.</p><p class="mono extra">Temizlik · Boya · Bakım</p></div>
@@ -101,16 +102,17 @@
 
   <section id="hizmetler">
     <div class="wrap">
-      <h2>Altı iş, tek adres</h2>
+      <h2>Hepsi tek adreste</h2>
       <p class="giris">İhtiyacınız olanları işaretleyin, fişiniz hazırlansın. WhatsApp'tan ya da e-postayla gönderin, gelip alalım.</p>
       <div class="secim">
         <div class="rows">
-          <article><input type="checkbox" id="h0" value="Kuru temizleme"><h3><label for="h0">Kuru temizleme</label></h3><p>Takım elbise, mont, kaban, elbise ve hassas kumaşlar için kuru temizleme.</p></article>
+          <article><input type="checkbox" id="h0" value="Kuru temizleme"><h3><label for="h0">Kuru temizleme</label></h3><p>Takım elbise, mont, kaban, gelinlik, deri, süet, şapka ve hassas kumaşlar. Organik kuru temizleme de yapıyoruz.</p></article>
           <article><input type="checkbox" id="h1" value="Ütü"><h3><label for="h1">Ütü</label></h3><p>Gömlek, pantolon ve elbiseleriniz için buharlı profesyonel ütü.</p></article>
           <article><input type="checkbox" id="h2" value="Terzi"><h3><label for="h2">Terzi</label></h3><p>Paça, daraltma, fermuar değişimi ve tadilat işleri.</p></article>
           <article><input type="checkbox" id="h3" value="Lostra"><h3><label for="h3">Lostra</label></h3><p>Ayakkabı ve botlarınız için temizlik, boya ve bakım.</p></article>
           <article><input type="checkbox" id="h4" value="Perde yıkama"><h3><label for="h4">Perde yıkama</label></h3><p>Tül, fon ve stor perdeleriniz temizlenip teslim edilir.</p></article>
           <article><input type="checkbox" id="h5" value="Halı yıkama"><h3><label for="h5">Halı yıkama</label></h3><p>Halılarınız servisimizle alınır, yıkanır ve geri getirilir.</p></article>
+          <article><input type="checkbox" id="h6" value="Yorgan ve çamaşır"><h3><label for="h6">Yorgan ve çamaşır</label></h3><p>Yorgan, nevresim ve günlük çamaşırlarınızın yıkanması.</p></article>
         </div>
         <aside class="fis" aria-label="Servis fişi">
           <p class="fis-bas"><b>Clean</b><span>Servis fişi</span></p>
@@ -183,7 +185,9 @@
         </div>
         <div class="grup">
           <h3>Hizmetler</h3>
-          <details name="sss"><summary>Hangi hizmetleri veriyorsunuz?</summary><p>Kuru temizleme, ütü, terzi, lostra, perde yıkama ve halı yıkama.</p></details>
+          <details name="sss"><summary>Hangi hizmetleri veriyorsunuz?</summary><p>Kuru temizleme, ütü, terzi, lostra, perde ve halı yıkama. Ayrıca gelinlik, deri, süet, şapka, yorgan, nevresim ve çamaşır temizliği yapıyoruz.</p></details>
+          <details name="sss"><summary>Gelinlik, deri ve süet temizliyor musunuz?</summary><p>Evet. Kumaşın türünü ve varsa lekeleri görebilmemiz için önce WhatsApp'tan fotoğraf gönderebilir ya da parçayı dükkana getirebilirsiniz.</p></details>
+          <details name="sss"><summary>Yorgan, nevresim ve çamaşır alıyor musunuz?</summary><p>Evet, üçünü de yıkıyoruz. Fişte “Yorgan ve çamaşır” seçeneğini işaretleyip notunuza ne göndereceğinizi yazın.</p></details>
           <details name="sss"><summary>Kuru temizleme nedir, normal yıkamadan farkı ne?</summary><p>Kuru temizlemede kumaş su yerine özel bir temizleme sıvısıyla temizlenir. Bu yüzden suda çekebilen, formu bozulabilen takım elbise, kaban ve hassas kumaşlar için tercih edilir.</p></details>
           <details name="sss"><summary>Terzide neler yapılıyor?</summary><p>Paça, daraltma, fermuar değişimi ve tadilat işleri.</p></details>
           <details name="sss"><summary>Temizlik ve tadilatı aynı anda verebilir miyim?</summary><p>Evet, ikisi de bizde yapılıyor. Fişte iki hizmeti birden işaretleyip notunuza ne istediğinizi yazmanız yeterli.</p></details>
