@@ -56,10 +56,10 @@ S = {
 'Leke olunca ne yapmalıyım?': 'What should I do about a stain?', 'Ovalamayın ve sıcak su kullanmayın, leke kumaşa yerleşebilir. Temiz bir bezle hafifçe bastırıp fazlasını alın, bekletmeden getirin. Lekenin ne olduğunu söylemeniz işimizi kolaylaştırır.': "Don't rub it or use hot water, as that can set the stain. Blot it gently with a clean cloth and bring it in soon. It helps if you tell us what caused it.",
 'Eşyamı vermeden önce ne yapmalıyım?': 'What should I do before handing over my items?', 'Ceplerini boşaltın, broş gibi takıları çıkarın. Leke, sökük ya da eksik düğme varsa bize gösterin ya da fişteki nota yazın.': 'Empty the pockets and remove brooches or pins. Show us any stains, loose seams or missing buttons, or mention them in the ticket note.',
 'Temizlenen kıyafeti nasıl saklamalıyım?': 'How should I store cleaned clothes?', 'Naylon kılıfını çıkarıp havalanan bir dolapta, omzuna uygun bir askıda saklayın. Naylon içinde uzun süre kalan kumaş nem tutabilir.': 'Take off the plastic cover and keep the garment in an airy wardrobe on a hanger that fits its shoulders. Fabric left in plastic for a long time can trap moisture.',
-'Temiz, ütülü, kapınızda.': 'Clean, pressed, at your door.', 'Ara': 'Call', 'Yol tarifi': 'Directions',
+'Temiz, ütülü, kapınızda.': 'Clean, pressed, at your door.', "Instagram'da takip edin": 'Follow us on Instagram', 'Ara': 'Call', 'Yol tarifi': 'Directions',
 }
 # Çevrilmeden kalması gerekenler: marka adı, adres, telefon, saatler
-AYNI = {'EN', 'English', 'Clean', 'WhatsApp', 'Kuru Temizleme &amp; Terzi', 'Çengelköy, Albay Hüsamettin Ertürk Sk. 3/D', '34680 Üsküdar / İstanbul', 'Clean Kuru Temizleme &amp; Terzi · Albay Hüsamettin Ertürk Sk. 3/D, Çengelköy', 'iletisim@cleankurutemizleme.com'}
+AYNI = {'Instagram: @cleankurutemizleme', 'EN', 'English', 'Clean', 'WhatsApp', 'Kuru Temizleme &amp; Terzi', 'Çengelköy, Albay Hüsamettin Ertürk Sk. 3/D', '34680 Üsküdar / İstanbul', 'Clean Kuru Temizleme &amp; Terzi · Albay Hüsamettin Ertürk Sk. 3/D, Çengelköy', 'iletisim@cleankurutemizleme.com'}
 h = (KOK / 'index.html').read_text(encoding='utf-8')
 eksik, kullanilan = [], set()
 def cevir(m):
