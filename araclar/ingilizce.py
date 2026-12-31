@@ -91,6 +91,6 @@ if eksik: sys.exit('Çevirisi olmayan yazılar:\n- ' + '\n- '.join(eksik))
 for k in S.keys() - kullanilan: print('Sözlükte artık kullanılmayan:', k)
 for hedef in (KOK / 'en', KOK / 'yayin' / 'en'):
     hedef.mkdir(parents=True, exist_ok=True); (hedef / 'index.html').write_text(tum, encoding='utf-8')
-for f in ('index.html', 'style.css', 'site.js', 'sahne.js', 'logo.png', 'favicon.png', 'apple-touch-icon.png', 'paylasim.jpg', 'robots.txt', 'sitemap.xml'):
+for f in ('index.html', 'style.css', 'site.js', 'sahne.js', 'logo.png', 'favicon.png', 'apple-touch-icon.png', 'paylasim.jpg', 'robots.txt', 'sitemap.xml', 'googleab213c15b83728f1.html'):
     shutil.copy2(KOK / f, KOK / 'yayin' / f)
 print('Tamam: en/index.html ve yayin/ güncellendi')
