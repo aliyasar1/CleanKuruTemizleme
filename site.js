@@ -56,26 +56,25 @@
     liste.replaceChildren(...(ad.length ? ad : [L.bos]).map((s) => {
       const li = document.createElement('li'); li.textContent = s; if (!ad.length) li.className = 'bos'; return li;
     }));
-    // Yıldızlar WhatsApp'ta kalın yazıya döner; boş kalan satırlar personele neyi soracağını gösterir
+    // Mesajı müşteri kendi numarasından gönderir, bu yüzden onun ağzından yazılır.
+    // Yıldızlar WhatsApp'ta kalın yazıya döner.
     const v = Object.fromEntries(Object.entries(alan).map(([k, e]) => [k, e.value.replace(/[*_~`]/g, '').replace(/\s+/g, ' ').trim()]));
-    const dolu = sec.length || Object.values(v).some(Boolean), yok = '(belirtilmedi)';
+    const dolu = sec.length || Object.values(v).some(Boolean);
+    const eksik = [!v.adres && 'adresimi', !v.zaman && 'uygun olduğum saati'].filter(Boolean).join(' ve ');
+    const bilgi = [v.ad && '*Adım:* ' + v.ad, v.adres && '*Adresim:* ' + v.adres, v.zaman && '*Uygun olduğum zaman:* ' + v.zaman].filter(Boolean);
     const m = !dolu ? [L.selam] : [
-      '*YENİ SERVİS TALEBİ*',
-      'Web sitesinden, ' + new Date().toLocaleString('tr-TR', { timeZone: 'Europe/Istanbul', dateStyle: 'short', timeStyle: 'short' }),
+      ...(en ? ['Hello, I speak English.'] : []),
+      'Merhaba, web sitenizden yazıyorum. Eşyalarımı kapımdan almanızı rica ediyorum.',
+      ...(bilgi.length ? ['', ...bilgi] : []),
+      ...(sec.length ? ['', '*Yaptırmak istediklerim:*', ...sec.map((s) => '• ' + s)] : []),
+      ...(v.not ? ['', '*Notum:* ' + v.not] : []),
       '',
-      ...(en ? ['*Müşterinin dili:* İngilizce'] : []),
-      '*Müşteri:* ' + (v.ad || yok),
-      '*Adres:* ' + (v.adres || yok),
-      '*Alım zamanı:* ' + (v.zaman || yok),
-      '',
-      '*YAPILACAK İŞLER' + (sec.length ? ' (' + sec.length + ')' : '') + '*',
-      ...(sec.length ? sec.map((s) => '• ' + s) : [yok]),
-      '',
-      '*Müşteri notu:* ' + (v.not || 'Yok'),
+      ...(eksik ? [eksik[0].toLocaleUpperCase('tr') + eksik.slice(1) + ' buradan yazacağım.'] : []),
+      'Teşekkürler.',
     ];
     document.querySelectorAll('[data-wa]').forEach((a) => { a.href = 'https://wa.me/905464220515?text=' + encodeURIComponent(m.join('\n')); });
     // E-postada kalın yazı olmadığı için yıldızlar atılır
-    const konu = !dolu ? L.konu : 'Yeni servis talebi' + (v.ad ? ' - ' + v.ad : '');
+    const konu = !dolu ? L.konu : 'Servis talebi' + (v.ad ? ' - ' + v.ad : '');
     document.querySelector('[data-posta]').href = 'mailto:iletisim@cleankurutemizleme.com?subject=' + encodeURIComponent(konu) + '&body=' + encodeURIComponent(m.join('\r\n').replace(/\*/g, ''));
     bar.textContent = sec.length ? L.gonder + ' (' + sec.length + ')' : 'WhatsApp';
   }
