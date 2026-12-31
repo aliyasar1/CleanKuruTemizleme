@@ -5,7 +5,7 @@
 - `index.html`: Türkçe sayfa
 - `en/index.html`: İngilizce sayfa, elle düzenlenmez
 - `sahne.js`: 3D vitrin, `site.js`: menü, servis fişi, sorular
-- `yayin/`: yayına yüklenecek dosyalar
+- `yayin/`: aynı dosyaların elle yükleme için kopyası (depoya girmez)
 
 Bir yazı değişince `araclar/ingilizce.py` içindeki sözlük güncellenir, sonra:
 
