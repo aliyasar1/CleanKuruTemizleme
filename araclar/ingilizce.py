@@ -59,7 +59,7 @@ S = {
 'Temiz, ütülü, kapınızda.': 'Clean, pressed, at your door.', "Instagram'da takip edin": 'Follow us on Instagram', 'Ara': 'Call', 'Yol tarifi': 'Directions',
 }
 # Çevrilmeden kalması gerekenler: marka adı, adres, telefon, saatler
-AYNI = {'Instagram: @cleankurutemizleme', 'EN', 'English', 'Clean', 'WhatsApp', 'Kuru Temizleme &amp; Terzi', 'Çengelköy, Albay Hüsamettin Ertürk Sk. 3/D', '34680 Üsküdar / İstanbul', 'Clean Kuru Temizleme &amp; Terzi · Albay Hüsamettin Ertürk Sk. 3/D, Çengelköy', 'iletisim@cleankurutemizleme.com'}
+AYNI = {'Instagram: @cleankurutemizleme', 'EN', 'English', 'Clean', 'WhatsApp', 'Kuru Temizleme &amp; Terzi', 'Çengelköy, Albay Hüsamettin Ertürk Sk. 3/D', '34680 Üsküdar / İstanbul', 'Clean Kuru Temizleme &amp; Terzi · Albay Hüsamettin Ertürk Sk. 3/D, Çengelköy', 'iletisim@cleankurutemizleme.com', '© 2026 Clean Kuru Temizleme &amp; Terzi ·', 'Powered by YGE Studio'}
 h = (KOK / 'index.html').read_text(encoding='utf-8')
 eksik, kullanilan = [], set()
 def cevir(m):

@@ -26,13 +26,18 @@
   addEventListener('scroll', read, { passive: true });
   addEventListener('resize', read);
   tabs.forEach((t, i) => t.addEventListener('click', () => go(i)));
-  let sx = null;
-  mount.addEventListener('pointerdown', (e) => { sx = e.clientX; });
+  // Sağa-sola kaydırma: yazıların üstünden de çalışsın diye tüm ekranı dinler.
+  let bas = null;
+  const ekran = document.querySelector('.ekran');
+  ekran.addEventListener('pointerdown', (e) => { bas = e.isPrimary && e.button === 0 ? [e.clientX, e.clientY] : null; });
   addEventListener('pointerup', (e) => {
-    if (sx !== null && Math.abs(e.clientX - sx) > 45) go(index + (e.clientX < sx ? 1 : -1));
-    sx = null;
+    if (!bas) return;
+    const dx = e.clientX - bas[0], dy = e.clientY - bas[1];
+    bas = null;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.2) go(index + (dx < 0 ? 1 : -1));
   });
-  addEventListener('pointercancel', () => { sx = null; });
+  addEventListener('pointercancel', () => { bas = null; });
+  ekran.addEventListener('dragstart', (e) => e.preventDefault());
   read();
 
   async function kur() {

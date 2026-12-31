@@ -34,6 +34,7 @@ nav a:hover { color: var(--sky); }
 .hero { height: calc(100svh + 325vh); }
 .ekran { position: sticky; top: 0; height: 100svh; min-height: 560px; overflow: hidden; background: radial-gradient(70% 60% at 50% 38%, #1c56a3, #0a2547 60%, var(--ink)); }
 .sahne { position: absolute; inset: 0; touch-action: pan-y; cursor: grab; }
+.ekran { touch-action: pan-y pinch-zoom; -webkit-user-select: none; user-select: none; }
 .sahne:active { cursor: grabbing; }
 .sahne canvas { display: block; animation: ac .8s; }
 @keyframes ac { from { opacity: 0; } }
@@ -147,6 +148,7 @@ footer { display: grid; justify-items: center; gap: 28px; padding: 110px 22px 60
 footer img { display: block; height: auto; }
 .son { max-width: 14ch; font-size: clamp(2rem, 7vw, 5.6rem); font-stretch: 125%; font-weight: 800; line-height: 1; letter-spacing: -.02em; text-transform: uppercase; color: #fff; text-wrap: balance; }
 footer .mono { margin-top: 24px; color: #cfdef3; }
+footer .mono + .mono { margin-top: -10px; opacity: .75; }
 .atla { position: fixed; top: -80px; left: 16px; z-index: 40; padding: 12px 20px; background: #fff; color: var(--navy); }
 .atla:focus { top: 12px; }
 main:focus { outline: 0; }
